@@ -34,7 +34,7 @@
           Keraton Tertua di Kota Cirebon
         </p>
         <div class="btn-component-2">
-          <img class="frame" alt="Frame" src="../assets/frame.png" />
+          <img class="frame" alt="Frame" src="../assets/Frame.png" />
         </div>
     </div>
     </div>
